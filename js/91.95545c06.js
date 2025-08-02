@@ -1,2 +1,0 @@
-"use strict";(self["webpackChunkfrontend"]=self["webpackChunkfrontend"]||[]).push([[91],{91:(n,t,s)=>{s.r(t),s.d(t,{default:()=>f});var e=s(641);const r={class:"about"};function u(n,t){return(0,e.uX)(),(0,e.CE)("div",r,t[0]||(t[0]=[(0,e.Lk)("h1",null,"This is an about page",-1)]))}var c=s(262);const o={},a=(0,c.A)(o,[["render",u]]),f=a},262:(n,t)=>{t.A=(n,t)=>{const s=n.__vccOpts||n;for(const[e,r]of t)s[e]=r;return s}}}]);
-//# sourceMappingURL=91.95545c06.js.map
